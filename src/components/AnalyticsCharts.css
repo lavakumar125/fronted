@@ -1,0 +1,130 @@
+.analytics-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.analytics-card {
+  padding: 30px !important;
+  background: rgba(15, 15, 20, 0.4) !important;
+  border: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+.analytics-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  margin-bottom: 30px;
+  text-transform: uppercase;
+}
+
+.pie-section {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.pie-chart-wrapper {
+  width: 140px;
+  height: 140px;
+  position: relative;
+}
+
+.pie-chart {
+  transform: rotate(-90deg);
+  border-radius: 50%;
+}
+
+.pie-segment {
+  stroke-linecap: round;
+  transition: stroke-dasharray 0.8s ease;
+}
+
+.pie-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex-grow: 1;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+}
+
+.legend-item .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.legend-item .label {
+  flex-grow: 1;
+}
+
+.legend-item .val {
+  font-weight: 700;
+  color: #fff;
+}
+
+.bar-chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 180px;
+  padding: 0 10px;
+  gap: 12px;
+}
+
+.bar-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.bar {
+  width: 100%;
+  background: linear-gradient(180deg, var(--primary), rgba(139, 92, 246, 0.2));
+  border-radius: 8px 8px 0 0;
+  position: relative;
+  transition: height 1s cubic-bezier(0.4, 0, 0.2, 1);
+  min-height: 4px;
+}
+
+.bar:hover {
+  background: var(--primary);
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.4);
+}
+
+.bar-val {
+  position: absolute;
+  top: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--primary);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.bar:hover .bar-val {
+  opacity: 1;
+}
+
+.bar-label {
+  font-size: 0.75rem;
+  color: #64748b;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .analytics-container {
+    grid-template-columns: 1fr;
+  }
+}

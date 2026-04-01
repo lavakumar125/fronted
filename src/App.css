@@ -1,0 +1,8 @@
+.app-background {
+  min-height: 100vh;
+  width: 100vw;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Optional animated floating particles background effect can be added here */
